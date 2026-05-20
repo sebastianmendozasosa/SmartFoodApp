@@ -3,7 +3,7 @@ const router = express.Router();
 const { GoogleGenAI } = require("@google/genai");
 
 const ai = new GoogleGenAI({
-  apiKey: process.env.GEMINI_API_KEY || "AIzaSyDwzApJvxypuF_Vnaq401JhvFFPVxQl-98"
+  apiKey: process.env.GEMINI_API_KEY || "AIzaSyAd_vZMnCHBvwkplcm7EzFE3eNg0bXGQyE"
 });
 
 /**
